@@ -19,6 +19,20 @@ This guide walks you through pushing the `mvc_boilerplate` project to GitHub.
    git config --global user.email "your.email@example.com"
    ```
 
+   To check your current Git identity:
+   ```powershell
+   # Global identity (applies to all repos for this user)
+   git config --global user.name
+   git config --global user.email
+
+   # Local identity (applies to the current repo only, if overridden)
+   git config user.name
+   git config user.email
+
+   # List all Git config (global + local) with origin of each value
+   git config --list --show-origin
+   ```
+
 ---
 
 ## Step 1 — Initialize the Repository
