@@ -1,6 +1,6 @@
 <aside
   :class="sidebarToggle ? 'translate-x-0 lg:hidden' : '-translate-x-full'"
-  class="sidebar fixed left-0 top-0 z-99999 flex h-screen w-[290px] flex-col overflow-y-hidden border-r border-gray-200 bg-white dark:border-gray-700 dark:bg-gray-900 lg:static lg:translate-x-0"
+  class="sidebar fixed left-0 top-0 z-99999 flex h-screen w-[290px] flex-col overflow-y-hidden border-r border-gray-200 bg-white -translate-x-full dark:border-gray-700 dark:bg-gray-900 lg:static lg:translate-x-0"
 >
 <!-- <aside
   :class="sidebarToggle ? 'translate-x-0 lg:w-[90px]' : '-translate-x-full'"
@@ -20,7 +20,7 @@
       </span>
 
       <img
-        class="logo-icon"
+        class="logo-icon hidden"
         :class="sidebarToggle ? 'lg:block' : 'hidden'"
         src="/img/logo/logo.png"
         alt="Logo"
