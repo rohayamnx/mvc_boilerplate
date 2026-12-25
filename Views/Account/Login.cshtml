@@ -13,6 +13,7 @@
     <meta http-equiv="X-UA-Compatible" content="ie=edge" />
     <title>@ViewData["Title"] - MVC Boilerplate</title>
     <link rel="stylesheet" href="~/css/tailwind.css" asp-append-version="true" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
     <style>
         *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
@@ -940,5 +941,20 @@
 
     <!-- Validation Scripts -->
     <partial name="_ValidationScriptsPartial" />
+
+    <script type="module">
+      import Chatbot from "https://denser.ai/u/widget/web.min.js";
+      Chatbot.init({ chatbotId: "chatbot_w5bm0t5rmqojng4to7xzv" });
+
+      // The portrait bot icon stretches the launcher's grid row, which pushes the
+      // close chevron out of center and clips it - pin the icon to the button box.
+      customElements.whenDefined("denser-chatbot").then(() => {
+        const host = document.querySelector("denser-chatbot");
+        if (!host || !host.shadowRoot) return;
+        const patch = document.createElement("style");
+        patch.textContent = ".launcher>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}";
+        host.shadowRoot.appendChild(patch);
+      });
+    </script>
 </body>
 </html>
